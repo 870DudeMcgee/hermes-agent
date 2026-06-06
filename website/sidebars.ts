@@ -9,6 +9,7 @@ const sidebars: SidebarsConfig = {
       collapsed: true,
       items: [
         'getting-started/quickstart',
+        'getting-started/from-scratch',
         'getting-started/installation',
         'getting-started/termux',
         'getting-started/nix-setup',
